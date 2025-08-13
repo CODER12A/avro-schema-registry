@@ -1,0 +1,5 @@
+com\bootcamp\BootcampApplication.class
+com\example\avro\OrderCreatedEvent$Builder.class
+com\example\avro\OrderCreatedEvent.class
+com\example\consumer\OrderConsumer.class
+com\example\producer\OrderProducer.class

@@ -1,0 +1,10 @@
+{
+  "type": "record",
+  "namespace": "com.example.avro",
+  "name": "OrderCreatedEvent",
+  "fields": [
+    { "name": "orderId", "type": "string" },
+    { "name": "status", "type": "string" },
+    { "name": "amount", "type": "double" }
+  ]
+}
